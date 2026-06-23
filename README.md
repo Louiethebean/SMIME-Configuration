@@ -90,6 +90,17 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
+## 🎯 What I Learned / Skills Demonstrated
+
+- **PKI fundamentals** — the practical difference between signing (proves identity/integrity) and encrypting (proves confidentiality), and why S/MIME needs the recipient's public cert before it can encrypt anything to them.
+- **X.509 certificate lifecycle** — requesting, installing, and eventually revoking certs, and what happens to existing signed/encrypted mail when a cert expires.
+- **Client-side configuration across tools** — mapping the same underlying standard onto different mail client UIs (Outlook, Thunderbird) without the abstraction breaking.
+- **Key management hygiene** — why private key storage and passphrase strength matter more than the cryptography itself in most real-world failures.
+
+**Problem solved:** turned a standard that's usually configured once and forgotten into a guide that explains *why* each step matters, not just which buttons to click.
+
+---
+
 ## 📚 References
 
 - [Microsoft Docs - S/MIME for Outlook](https://learn.microsoft.com/en-us/microsoft-365/compliance/s-mime-overview)
