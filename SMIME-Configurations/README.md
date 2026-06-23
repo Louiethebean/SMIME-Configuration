@@ -96,7 +96,7 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ## 📄 License
 
-This project is licensed under the MIT License. See [LICENSE] for details.
+This project is licensed under the MIT License. See [LICENSE](./MIT%20License.txt) for details.
 
 ---
 
