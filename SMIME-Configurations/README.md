@@ -1,6 +1,10 @@
 # ✉️ S/MIME Email Encryption Setup Guide
 
+![License](https://img.shields.io/badge/license-MIT-blue) ![Topic](https://img.shields.io/badge/topic-Email%20Security-orange) ![Standard](https://img.shields.io/badge/standard-X.509%20%2F%20S%2FMIME-6a040f)
+
 This repository provides a detailed guide to setting up **S/MIME (Secure/Multipurpose Internet Mail Extensions)** for secure email communication. S/MIME enables you to **digitally sign** and **encrypt** emails using X.509 certificates.
+
+![Architecture](./architecture.svg)
 
 ---
 
