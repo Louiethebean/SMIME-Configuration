@@ -1,4 +1,4 @@
-# ✉️ S/MIME Email Encryption Setup Guide
+# S/MIME Email Encryption Setup Guide
 
 ![License](https://img.shields.io/badge/license-MIT-blue) ![Topic](https://img.shields.io/badge/topic-Email%20Security-orange) ![Standard](https://img.shields.io/badge/standard-X.509%20%2F%20S%2FMIME-6a040f)
 
@@ -8,16 +8,16 @@ This repository provides a detailed guide to setting up **S/MIME (Secure/Multipu
 
 ---
 
-## 📘 What Is S/MIME?
+## What Is S/MIME?
 
 S/MIME is a widely adopted protocol for securing email communication. It uses public key infrastructure (PKI) to:
 
-- 🔏 Encrypt messages so only intended recipients can read them
-- ✍️ Digitally sign messages to verify sender identity and ensure message integrity
+- Encrypt messages so only intended recipients can read them
+- Digitally sign messages to verify sender identity and ensure message integrity
 
 ---
 
-## 📋 Requirements
+## Requirements
 
 - Email client that supports S/MIME (e.g., Outlook, Thunderbird, Apple Mail)
 - A valid S/MIME certificate (free or paid)
@@ -26,7 +26,7 @@ S/MIME is a widely adopted protocol for securing email communication. It uses pu
 
 ---
 
-## 🔐 Obtaining an S/MIME Certificate
+## Obtaining an S/MIME Certificate
 
 You can get a free or paid certificate from providers such as:
 
@@ -39,7 +39,7 @@ Or generate your own using OpenSSL for internal use.
 
 ---
 
-## 🛠️ Generate a Self-Signed Certificate (Optional)
+## Generate a Self-Signed Certificate (Optional)
 
 ```bash
 openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout smime.key -out smime.crt
@@ -50,7 +50,7 @@ Import the `.pfx` file into your email client.
 
 ---
 
-## 📥 Install S/MIME in Outlook
+## Install S/MIME in Outlook
 
 1. Open **Outlook > Options > Trust Center > Trust Center Settings > Email Security**
 2. Under **Digital IDs (Certificates)** click **Import/Export**
@@ -62,7 +62,7 @@ Import the `.pfx` file into your email client.
 
 ---
 
-## 📥 Install S/MIME in Thunderbird
+## Install S/MIME in Thunderbird
 
 1. Open Thunderbird and go to **Account Settings**
 2. Go to **End-to-End Encryption**
@@ -72,7 +72,7 @@ Import the `.pfx` file into your email client.
 
 ---
 
-## 📧 Sending Secure Emails
+## Sending Secure Emails
 
 - **Digitally Signed Email**: Verifies sender and ensures message was not modified
 - **Encrypted Email**: Protects content from eavesdropping
@@ -81,7 +81,7 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
-## 🧠 Tips & Best Practices
+## Tips & Best Practices
 
 - Use strong passphrases for private keys
 - Store certificates in secure locations
@@ -90,7 +90,7 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
-## 🎯 What I Learned / Skills Demonstrated
+## What I Learned / Skills Demonstrated
 
 - **PKI fundamentals** — the practical difference between signing (proves identity/integrity) and encrypting (proves confidentiality), and why S/MIME needs the recipient's public cert before it can encrypt anything to them.
 - **X.509 certificate lifecycle** — requesting, installing, and eventually revoking certs, and what happens to existing signed/encrypted mail when a cert expires.
@@ -101,7 +101,7 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
-## 📚 References
+## References
 
 - [Microsoft Docs - S/MIME for Outlook](https://learn.microsoft.com/en-us/microsoft-365/compliance/s-mime-overview)
 - [Thunderbird S/MIME Guide](https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages)
@@ -109,10 +109,10 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See [LICENSE](./MIT%20License.txt) for details.
 
 ---
 
-🔐 Secure your emails with S/MIME — ensure privacy, authenticity, and trust in your communications.
+Secure your emails with S/MIME — ensure privacy, authenticity, and trust in your communications.
