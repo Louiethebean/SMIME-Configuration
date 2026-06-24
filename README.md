@@ -81,6 +81,31 @@ You need the **recipient’s public certificate** to send encrypted messages.
 
 ---
 
+## Tooling: Certificate Expiry & Key Usage Auditor
+
+"Regularly update and revoke expired or compromised certificates" is easy to say and easy to forget. `scripts/smime_cert_audit.py` scans a directory of certs and tells you which ones need attention before they cause a signing/encryption failure.
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/smime_cert_audit.py /path/to/certs --warn-days 30 --format md
+```
+
+What it does:
+- Recursively scans a directory for `.pem`/`.crt`/`.cer`/`.der` certificate files
+- Reports days remaining until expiry, flagging `EXPIRED` and `EXPIRING SOON` (configurable threshold)
+- Extracts subject, issuer, and key usage flags (digital signature, key encipherment, etc.) so you can spot a cert that's missing the usage it needs for S/MIME
+- Surfaces unparseable files as findings instead of silently skipping them
+- Sorts output by urgency — expired certs first
+
+Run the test suite (generates its own throwaway test certs, no real keys/certs needed):
+
+```bash
+pip install pytest
+pytest tests/
+```
+
+---
+
 ## Tips & Best Practices
 
 - Use strong passphrases for private keys
